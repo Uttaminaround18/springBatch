@@ -1,0 +1,11 @@
+[
+  {
+    "saleId": 1,
+    "productId": 101,
+    "customerId": 501,
+    "saleDate": "2026-05-17",
+    "saleAmount": 2500.50,
+    "storeLocation": "Kolkata",
+    "country": "India"
+  }
+]
