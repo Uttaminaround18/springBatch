@@ -7,5 +7,456 @@
     "saleAmount": 2500.50,
     "storeLocation": "Kolkata",
     "country": "India"
+  },
+
+  {
+    "saleId": 1,
+    "productId": 101,
+    "customerId": 501,
+    "saleDate": "2026-05-17",
+    "saleAmount": 2500.50,
+    "storeLocation": "Kolkata",
+    "country": "India"
+  },
+  {
+    "saleId": 2,
+    "productId": 102,
+    "customerId": 502,
+    "saleDate": "2026-05-16",
+    "saleAmount": 1320.75,
+    "storeLocation": "Mumbai",
+    "country": "India"
+  },
+  {
+    "saleId": 3,
+    "productId": 103,
+    "customerId": 503,
+    "saleDate": "2026-05-15",
+    "saleAmount": 499.99,
+    "storeLocation": "Delhi",
+    "country": "India"
+  },
+  {
+    "saleId": 4,
+    "productId": 104,
+    "customerId": 504,
+    "saleDate": "2026-05-14",
+    "saleAmount": 7800.00,
+    "storeLocation": "Bengaluru",
+    "country": "India"
+  },
+  {
+    "saleId": 5,
+    "productId": 105,
+    "customerId": 505,
+    "saleDate": "2026-05-13",
+    "saleAmount": 259.25,
+    "storeLocation": "Chennai",
+    "country": "India"
+  },
+  {
+    "saleId": 6,
+    "productId": 106,
+    "customerId": 506,
+    "saleDate": "2026-05-12",
+    "saleAmount": 1500.00,
+    "storeLocation": "Hyderabad",
+    "country": "India"
+  },
+  {
+    "saleId": 7,
+    "productId": 107,
+    "customerId": 507,
+    "saleDate": "2026-05-11",
+    "saleAmount": 3200.45,
+    "storeLocation": "Pune",
+    "country": "India"
+  },
+  {
+    "saleId": 8,
+    "productId": 108,
+    "customerId": 508,
+    "saleDate": "2026-05-10",
+    "saleAmount": 875.00,
+    "storeLocation": "Ahmedabad",
+    "country": "India"
+  },
+  {
+    "saleId": 9,
+    "productId": 109,
+    "customerId": 509,
+    "saleDate": "2026-05-09",
+    "saleAmount": 430.20,
+    "storeLocation": "Surat",
+    "country": "India"
+  },
+  {
+    "saleId": 10,
+    "productId": 110,
+    "customerId": 510,
+    "saleDate": "2026-05-08",
+    "saleAmount": 2199.99,
+    "storeLocation": "Jaipur",
+    "country": "India"
+  },
+  {
+    "saleId": 11,
+    "productId": 111,
+    "customerId": 511,
+    "saleDate": "2026-05-07",
+    "saleAmount": 999.95,
+    "storeLocation": "Lucknow",
+    "country": "India"
+  },
+  {
+    "saleId": 12,
+    "productId": 112,
+    "customerId": 512,
+    "saleDate": "2026-05-06",
+    "saleAmount": 145.00,
+    "storeLocation": "Kanpur",
+    "country": "India"
+  },
+  {
+    "saleId": 13,
+    "productId": 113,
+    "customerId": 513,
+    "saleDate": "2026-05-05",
+    "saleAmount": 605.30,
+    "storeLocation": "Nagpur",
+    "country": "India"
+  },
+  {
+    "saleId": 14,
+    "productId": 114,
+    "customerId": 514,
+    "saleDate": "2026-05-04",
+    "saleAmount": 3020.00,
+    "storeLocation": "Visakhapatnam",
+    "country": "India"
+  },
+  {
+    "saleId": 15,
+    "productId": 115,
+    "customerId": 515,
+    "saleDate": "2026-05-03",
+    "saleAmount": 775.75,
+    "storeLocation": "Bhopal",
+    "country": "India"
+  },
+  {
+    "saleId": 16,
+    "productId": 116,
+    "customerId": 516,
+    "saleDate": "2026-05-02",
+    "saleAmount": 4300.00,
+    "storeLocation": "Patna",
+    "country": "India"
+  },
+  {
+    "saleId": 17,
+    "productId": 117,
+    "customerId": 517,
+    "saleDate": "2026-05-01",
+    "saleAmount": 125.50,
+    "storeLocation": "Vadodara",
+    "country": "India"
+  },
+  {
+    "saleId": 18,
+    "productId": 118,
+    "customerId": 518,
+    "saleDate": "2026-04-30",
+    "saleAmount": 650.00,
+    "storeLocation": "Ghaziabad",
+    "country": "India"
+  },
+  {
+    "saleId": 19,
+    "productId": 119,
+    "customerId": 519,
+    "saleDate": "2026-04-29",
+    "saleAmount": 220.00,
+    "storeLocation": "Ludhiana",
+    "country": "India"
+  },
+  {
+    "saleId": 20,
+    "productId": 120,
+    "customerId": 520,
+    "saleDate": "2026-04-28",
+    "saleAmount": 1999.99,
+    "storeLocation": "Agra",
+    "country": "India"
+  },
+  {
+    "saleId": 21,
+    "productId": 121,
+    "customerId": 521,
+    "saleDate": "2026-04-27",
+    "saleAmount": 349.99,
+    "storeLocation": "Nashik",
+    "country": "India"
+  },
+  {
+    "saleId": 22,
+    "productId": 122,
+    "customerId": 522,
+    "saleDate": "2026-04-26",
+    "saleAmount": 410.40,
+    "storeLocation": "Faridabad",
+    "country": "India"
+  },
+  {
+    "saleId": 23,
+    "productId": 123,
+    "customerId": 523,
+    "saleDate": "2026-04-25",
+    "saleAmount": 2750.00,
+    "storeLocation": "Meerut",
+    "country": "India"
+  },
+  {
+    "saleId": 24,
+    "productId": 124,
+    "customerId": 524,
+    "saleDate": "2026-04-24",
+    "saleAmount": 520.00,
+    "storeLocation": "Rajkot",
+    "country": "India"
+  },
+  {
+    "saleId": 25,
+    "productId": 125,
+    "customerId": 525,
+    "saleDate": "2026-04-23",
+    "saleAmount": 129.99,
+    "storeLocation": "Kalyan",
+    "country": "India"
+  },
+  {
+    "saleId": 26,
+    "productId": 126,
+    "customerId": 526,
+    "saleDate": "2026-04-22",
+    "saleAmount": 890.00,
+    "storeLocation": "Vasai",
+    "country": "India"
+  },
+  {
+    "saleId": 27,
+    "productId": 127,
+    "customerId": 527,
+    "saleDate": "2026-04-21",
+    "saleAmount": 1440.25,
+    "storeLocation": "Varanasi",
+    "country": "India"
+  },
+  {
+    "saleId": 28,
+    "productId": 128,
+    "customerId": 528,
+    "saleDate": "2026-04-20",
+    "saleAmount": 310.00,
+    "storeLocation": "Srinagar",
+    "country": "India"
+  },
+  {
+    "saleId": 29,
+    "productId": 129,
+    "customerId": 529,
+    "saleDate": "2026-04-19",
+    "saleAmount": 760.60,
+    "storeLocation": "Aurangabad",
+    "country": "India"
+  },
+  {
+    "saleId": 30,
+    "productId": 130,
+    "customerId": 530,
+    "saleDate": "2026-04-18",
+    "saleAmount": 219.00,
+    "storeLocation": "Dhanbad",
+    "country": "India"
+  },
+  {
+    "saleId": 31,
+    "productId": 131,
+    "customerId": 531,
+    "saleDate": "2026-04-17",
+    "saleAmount": 540.00,
+    "storeLocation": "Amritsar",
+    "country": "India"
+  },
+  {
+    "saleId": 32,
+    "productId": 132,
+    "customerId": 532,
+    "saleDate": "2026-04-16",
+    "saleAmount": 1899.99,
+    "storeLocation": "Navi Mumbai",
+    "country": "India"
+  },
+  {
+    "saleId": 33,
+    "productId": 133,
+    "customerId": 533,
+    "saleDate": "2026-04-15",
+    "saleAmount": 72.50,
+    "storeLocation": "Ranchi",
+    "country": "India"
+  },
+  {
+    "saleId": 34,
+    "productId": 134,
+    "customerId": 534,
+    "saleDate": "2026-04-14",
+    "saleAmount": 249.99,
+    "storeLocation": "Kolhapur",
+    "country": "India"
+  },
+  {
+    "saleId": 35,
+    "productId": 135,
+    "customerId": 535,
+    "saleDate": "2026-04-13",
+    "saleAmount": 199.00,
+    "storeLocation": "Gwalior",
+    "country": "India"
+  },
+  {
+    "saleId": 36,
+    "productId": 136,
+    "customerId": 536,
+    "saleDate": "2026-04-12",
+    "saleAmount": 1340.75,
+    "storeLocation": "Moradabad",
+    "country": "India"
+  },
+  {
+    "saleId": 37,
+    "productId": 137,
+    "customerId": 537,
+    "saleDate": "2026-04-11",
+    "saleAmount": 980.00,
+    "storeLocation": "Jabalpur",
+    "country": "India"
+  },
+  {
+    "saleId": 38,
+    "productId": 138,
+    "customerId": 538,
+    "saleDate": "2026-04-10",
+    "saleAmount": 410.99,
+    "storeLocation": "Tiruchirappalli",
+    "country": "India"
+  },
+  {
+    "saleId": 39,
+    "productId": 139,
+    "customerId": 539,
+    "saleDate": "2026-04-09",
+    "saleAmount": 599.00,
+    "storeLocation": "Salem",
+    "country": "India"
+  },
+  {
+    "saleId": 40,
+    "productId": 140,
+    "customerId": 540,
+    "saleDate": "2026-04-08",
+    "saleAmount": 349.50,
+    "storeLocation": "Warangal",
+    "country": "India"
+  },
+  {
+    "saleId": 41,
+    "productId": 141,
+    "customerId": 541,
+    "saleDate": "2026-04-07",
+    "saleAmount": 275.00,
+    "storeLocation": "Guntur",
+    "country": "India"
+  },
+  {
+    "saleId": 42,
+    "productId": 142,
+    "customerId": 542,
+    "saleDate": "2026-04-06",
+    "saleAmount": 1450.00,
+    "storeLocation": "Bhubaneswar",
+    "country": "India"
+  },
+  {
+    "saleId": 43,
+    "productId": 143,
+    "customerId": 543,
+    "saleDate": "2026-04-05",
+    "saleAmount": 99.99,
+    "storeLocation": "Thane",
+    "country": "India"
+  },
+  {
+    "saleId": 44,
+    "productId": 144,
+    "customerId": 544,
+    "saleDate": "2026-04-04",
+    "saleAmount": 560.00,
+    "storeLocation": "Nanded",
+    "country": "India"
+  },
+  {
+    "saleId": 45,
+    "productId": 145,
+    "customerId": 545,
+    "saleDate": "2026-04-03",
+    "saleAmount": 2330.00,
+    "storeLocation": "Siliguri",
+    "country": "India"
+  },
+  {
+    "saleId": 46,
+    "productId": 146,
+    "customerId": 546,
+    "saleDate": "2026-04-02",
+    "saleAmount": 675.25,
+    "storeLocation": "Jodhpur",
+    "country": "India"
+  },
+  {
+    "saleId": 47,
+    "productId": 147,
+    "customerId": 547,
+    "saleDate": "2026-04-01",
+    "saleAmount": 120.00,
+    "storeLocation": "Bhubaneswar",
+    "country": "India"
+  },
+  {
+    "saleId": 48,
+    "productId": 148,
+    "customerId": 548,
+    "saleDate": "2026-03-31",
+    "saleAmount": 802.50,
+    "storeLocation": "Aligarh",
+    "country": "India"
+  },
+  {
+    "saleId": 49,
+    "productId": 149,
+    "customerId": 549,
+    "saleDate": "2026-03-30",
+    "saleAmount": 340.00,
+    "storeLocation": "Tirupati",
+    "country": "India"
+  },
+  {
+    "saleId": 50,
+    "productId": 150,
+    "customerId": 550,
+    "saleDate": "2026-03-29",
+    "saleAmount": 1550.00,
+    "storeLocation": "Muzaffarpur",
+    "country": "India"
   }
 ]
